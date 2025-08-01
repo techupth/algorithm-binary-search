@@ -10,7 +10,17 @@
 */
 
 // Start coding here
+function findNumberIndex(numbers, targetNumber) {
+    for (let i = 0; i < numbers.length; i++) {
+        if (numbers[i] === targetNumber) {
+            return i;
+        }
+    }
+}
 
 const sortedNumbers = [5, 12, 18, 23, 34, 45, 56, 67, 78, 89];
 console.log(findNumberIndex(sortedNumbers, 67)); // 7
 console.log(findNumberIndex(sortedNumbers, 10)); // -1
+
+
+
