@@ -13,7 +13,16 @@
 */
 
 // Start coding here
-
+function updateStudentScore(studentsInfo, targetStudent, addScore) {
+    for (let i = 0; i < studentsInfo.length; i++) {
+      if (studentsInfo[i].name === targetStudent) {
+        studentsInfo[i].score += addScore;
+        return `${targetStudent} score is now ${studentsInfo[i].score}`;
+      }
+    }
+    return `Not found ${targetStudent} on the list.`;
+  }
+  
 const studentsInfo = [
   { name: "Alice", age: 14, classNumber: 8, score: 70 },
   { name: "Bob", age: 13, classNumber: 7, score: 65 },

@@ -10,6 +10,13 @@
 */
 
 // Start coding here
+function findTargetStudent(studentsInfo, targetStudent) {
+    for (let i = 0; i < studentsInfo.length; i++) {
+        if(studentsInfo[i].name === targetStudent) {
+            return i;
+        }
+    }
+}
 
 const studentsInfo = [
   { name: "Alice", age: 14, classNumber: 8, favoriteSubject: "Math" },
@@ -21,3 +28,6 @@ const studentsInfo = [
 
 console.log(findTargetStudent(studentsInfo, "Charlie")); // 2
 console.log(findTargetStudent(studentsInfo, "Jenny")); // -1
+
+
+  
